@@ -1,7 +1,7 @@
 # UoSM UAV Stack
 
 A complete PX4-based autonomous UAV stack using a stereo camera (ZEDM) and 2D LiDAR (RPLidar S1) for under-canopy surveying in oil palm plantations.
-Virtual map generation and global path planning are available at [PalmOilDetectree2](https://github.com/limshoonkit/PalmOilDetectree2/).
+The annotated dataset for the crown delineation based on satellite imagery, synthetic map generation and global path planning are available at [PalmOilDetectree2](https://github.com/limshoonkit/PalmOilDetectree2/).
 
 ## Prerequisites
 
@@ -134,15 +134,13 @@ ros2 launch uosm_uav_bringup real_minimal.launch.py use_foxglove:=true
 This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
 See [LICENSE](./LICENSE) for full terms.
 
-## Citation???
-
-Cite so that my supervisor can keep his job and get a promotion.
+## Citation
 
 ```bibtex
 @article{uosm_uav_stack,
   title   = {xxx},
-  author  = {Janitor},
-  year    = {2026},
+  author  = {xxx},
+  year    = {2027},
   url     = {xxx},
   note    = {xxx}
 }
