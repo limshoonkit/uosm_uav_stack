@@ -2,6 +2,15 @@
 
 A complete PX4-based autonomous UAV stack using a stereo camera (ZEDM) and 2D LiDAR (RPLidar S1) for under-canopy surveying in oil palm plantations.
 The annotated dataset for the crown delineation based on satellite imagery, synthetic map generation and global path planning are available at [PalmOilDetectree2](https://github.com/limshoonkit/PalmOilDetectree2/).
+For experimentation on VIO perception system, can visit [DL-VINS-Factory-ROS2](https://github.com/limshoonkit/DL-VINS-Factory-ROS2).
+
+
+## Demo
+
+> **Note:** This video is from the deliverable for the MOSTI TED1 project, it does not represent the final paper.
+
+https://github.com/user-attachments/assets/0c85a57f-efcf-4baf-a0c5-90f54e67418d
+
 
 ## Prerequisites
 
@@ -114,7 +123,6 @@ ros2 launch uosm_uav_bringup real_minimal.launch.py use_foxglove:=true
 |---|---|
 | `src/` | Main ROS 2 packages |
 | `scripts/` | Setup and helper scripts |
-| `bags/` | Recorded rosbag data (real and simulation) |
 | `px4_related/` | PX4 params and related artifacts |
 | `jetson_config/` | Jetson device-specific configs |
 | `build/`, `install/` | Colcon build outputs |
@@ -147,5 +155,5 @@ See [LICENSE](./LICENSE) for full terms.
 ```
 
 ## Contact
-
+Feel free to send me an email.
 - Email: skl1g14@soton.ac.uk / lsk950329@hotmail.com
